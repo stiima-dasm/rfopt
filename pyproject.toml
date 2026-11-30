@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rfopt"
+version = "0.1.0"
+description = "Scalable approximate optimisation of random forests under polyhedral constraints, with optimality certificate"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Marco Leonesio" }]
+dependencies = ["numpy>=1.22", "scipy>=1.9", "scikit-learn>=1.0"]
+
+[project.optional-dependencies]
+test = ["pytest", "pandas"]
+docs = ["matplotlib", "reportlab"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
