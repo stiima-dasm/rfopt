@@ -9,6 +9,8 @@ description = "Scalable approximate optimisation of random forests under polyhed
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [{ name = "Marco Leonesio" }]
+license = { text = "MIT" }
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
 dependencies = ["numpy>=1.22", "scipy>=1.9", "scikit-learn>=1.0"]
 
 [project.optional-dependencies]

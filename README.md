@@ -183,3 +183,7 @@ python docs/manual/figures_it.py && python docs/manual/manual_it.py
 ## Citation
 
 Please cite the Information Sciences paper above when using rfopt.
+
+## License
+
+MIT License, © 2026 Consiglio Nazionale delle Ricerche (CNR-STIIMA). See [LICENSE](LICENSE).
