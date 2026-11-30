@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,11 +7,28 @@ name = "rfopt"
 version = "0.1.0"
 description = "Scalable approximate optimisation of random forests under polyhedral constraints, with optimality certificate"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Marco Leonesio" }]
-license = { text = "MIT" }
-classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["random forest", "tree ensembles", "surrogate optimization", "constrained optimization",
+            "process optimization", "scikit-learn"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Manufacturing",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = ["numpy>=1.22", "scipy>=1.9", "scikit-learn>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/stiima-dasm/rfopt"
+Documentation = "https://github.com/stiima-dasm/rfopt/blob/main/docs/rfopt_manual.pdf"
+Issues = "https://github.com/stiima-dasm/rfopt/issues"
+Paper = "https://doi.org/10.1016/j.ins.2026.123435"
 
 [project.optional-dependencies]
 test = ["pytest", "pandas"]

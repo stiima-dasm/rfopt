@@ -160,7 +160,7 @@ S += [P("1. A cosa serve", h1),
 
 # ------------------------------------------------------------------ 2
 S += [P("2. Installazione", h1),
-      L("Servono Python 3.9 o successivo, numpy, scipy e scikit-learn (versione 1.0 o successiva); pandas è "
+      L("Servono Python 3.10 o successivo, numpy, scipy e scikit-learn (versione 1.0 o successiva); pandas è "
         "facoltativo ma comodo. Dalla cartella del progetto:"),
       C('pip install -e ".[test]"      # installazione modificabile, con pytest e pandas\n'
         "pytest tests                  # deve terminare con: 11 passed"),

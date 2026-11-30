@@ -24,8 +24,10 @@ guaranteed to be the global optimum: the gap is the honest measure of its qualit
 ## Installation
 
 ```bash
-pip install .            # requires numpy, scipy, scikit-learn (>= 1.0)
+pip install rfopt        # requires numpy, scipy, scikit-learn (>= 1.0)
 ```
+
+Development install from a clone of the repository: `pip install -e ".[test]"`.
 
 ## Quick start
 
@@ -171,7 +173,8 @@ maximisation, ExtraTrees optimality, multi-sample leaves).
 
 ## Documentation
 
-User manual in English (`docs/rfopt_manual.pdf`) and Italian (`docs/rfopt_manuale.pdf`).
+User manual in [English](https://github.com/stiima-dasm/rfopt/blob/main/docs/rfopt_manual.pdf) and
+[Italian](https://github.com/stiima-dasm/rfopt/blob/main/docs/rfopt_manuale.pdf) (`docs/` folder).
 To rebuild them after changing the tool:
 
 ```bash
@@ -186,4 +189,4 @@ Please cite the Information Sciences paper above when using rfopt.
 
 ## License
 
-MIT License, © 2026 Consiglio Nazionale delle Ricerche (CNR-STIIMA). See [LICENSE](LICENSE).
+MIT License, © 2026 Consiglio Nazionale delle Ricerche (CNR-STIIMA). See [LICENSE](https://github.com/stiima-dasm/rfopt/blob/main/LICENSE).

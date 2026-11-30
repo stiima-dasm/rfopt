@@ -160,7 +160,7 @@ S += [P("1. What it is for", h1),
 
 # ------------------------------------------------------------------ 2
 S += [P("2. Installation", h1),
-      L("Python 3.9 or later is required, with numpy, scipy and scikit-learn (1.0 or later); pandas is optional but "
+      L("Python 3.10 or later is required, with numpy, scipy and scikit-learn (1.0 or later); pandas is optional but "
         "convenient. From the project folder:"),
       C('pip install -e ".[test]"      # editable install, with pytest and pandas\n'
         "pytest tests                  # must end with: 11 passed"),
